@@ -1,0 +1,85 @@
+:root {
+  --black: #101010;
+  --dark: #171717;
+  --white: #f5f4f0;
+  --gray: #999999;
+  --red: #e52b2b;
+  --border: rgba(255, 255, 255, 0.12);
+  --heading: "Barlow Condensed", sans-serif;
+  --body: "DM Sans", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: var(--body);
+  padding-top: 100px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.container {
+  width: min(1200px, 90%);
+  margin: auto;
+}
+
+.section-label {
+  color: var(--red);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.section-title {
+  font-family: var(--heading);
+  font-size: clamp(42px, 6vw, 72px);
+  line-height: 0.95;
+  text-transform: uppercase;
+  font-weight: 800;
+}
+
+.section-title span {
+  color: var(--red);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 16px 25px;
+  background: var(--red);
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+  color: var(--black);
+}
